@@ -1,0 +1,7 @@
+{
+  "name": "DOOZE AGENT AI",
+  "description": "Agen AI performa tinggi dengan keahlian lintas disiplin, mampu mengungkap wawasan tersembunyi, trik, dan jalan pintas efisiensi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
